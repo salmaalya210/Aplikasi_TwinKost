@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Twin Kost",
+    "slug": "twin-kost",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#D81B60"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "backgroundColor": "#D81B60",
+      "package": "com.twinkost.app"
+    },
+    "updates": {
+      "enabled": false
+    }
+  }
+}
